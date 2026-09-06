@@ -4,6 +4,8 @@ A translucent desktop overlay for accurately reading (X, Y) values off a graph s
 
 PlotRuler does not render the graph; it is a live see-through overlay.  The graph is whatever is running underneath — a browser, a PDF viewer, a plotting window. Calibrate once by clicking a couple of known points and typing their labels, then hover to read coordinates anywhere else, and click to copy coordinates to clipboard.
 
+![PlotRuler reading a logarithmic frequency-response graph](docs/assets/plotruler-demo.gif)
+
 ## Quick start
 
 ### Windows (exe)
